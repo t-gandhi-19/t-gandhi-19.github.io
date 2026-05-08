@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarushi Gandhi — AI Engineer</title>
+  <meta name="description" content="Tarushi Gandhi — MS in AI at Boston University. Building tools at the edge of LLMs and systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="topnav">
+    <a href="#top" class="brand">TG</a>
+    <nav>
+      <a href="#about">about</a>
+      <a href="#experience">experience</a>
+      <a href="#projects">projects</a>
+      <a href="#contact">contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero reveal">
+      <p class="eyebrow">// boston, ma</p>
+      <h1 class="name">Tarushi Gandhi</h1>
+      <p class="tagline">
+        <span class="cursor-text" id="typewriter"></span><span class="caret" aria-hidden="true">▍</span>
+      </p>
+      <ul class="herolinks">
+        <li><a href="mailto:tarushigandhi19@gmail.com">email</a></li>
+        <li><a href="https://www.linkedin.com/in/tarushi-gandhi" target="_blank" rel="noopener">linkedin</a></li>
+        <li><a href="https://github.com/t-gandhi-19" target="_blank" rel="noopener">github</a></li>
+        <li><a href="assets/resume.pdf" target="_blank" rel="noopener">resume ↗</a></li>
+      </ul>
+    </section>
+
+    <hr class="divider" />
+
+    <section id="about" class="reveal">
+      <h2>About</h2>
+      <p class="lead">
+        I'm a Master's student in Artificial Intelligence at <strong>Boston University</strong> (4.0 GPA, graduating Dec 2026), with a B.Tech in Computer Science &amp; AI from <strong>IIIT Delhi</strong>. Before BU, I shipped CI/CD and onboarding automation on the Snowflake platform team at <strong>NatWest</strong>, and published research on LLMs for unit-test generation at <strong>LLM4Code @ ICSE 2024</strong>.
+      </p>
+      <p class="lead">
+        These days I'm interested in LLM tooling, long-context architectures, and AI alignment — I'm a fellow with the AI Alignment student group at BU.
+      </p>
+    </section>
+
+    <hr class="divider" />
+
+    <section id="experience" class="reveal">
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li>
+          <div class="t-when">2024-07 → 2025-08</div>
+          <div class="t-what">
+            <h3>Software Engineer · Snowflake Platform</h3>
+            <p class="t-where">NatWest Group · Gurgaon, India</p>
+            <ul>
+              <li>Built an automated Snowflake CI/CD framework with GitLab Runner, AWS S3 &amp; Lambda — eliminated manual release steps.</li>
+              <li>Designed an automated domain onboarding system (ServiceNow API → Snowflake Python connector → AWS Scheduled Lambda), cutting SLA from <strong>5 days to 5 minutes</strong>.</li>
+              <li>Secured the PCI DSS pipeline by replacing public Snowflake notifications with External Function + API Gateway + SNS.</li>
+              <li>Shipped a Streamlit governance app collapsing a multi-step process into one UI action.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="t-when">2023-01 → 2024-07</div>
+          <div class="t-what">
+            <h3>Research Assistant</h3>
+            <p class="t-where">IIIT Delhi · India</p>
+            <ul>
+              <li>Investigated LLMs (ChatGPT) vs. traditional tools (Pynguin) for Python unit-test generation; prompt-chaining lifted code coverage by <strong>+28%</strong>.</li>
+              <li>Published &amp; presented at LLM4Code, ICSE 2024 — <em>Unit Test Generation using Generative AI</em>.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="t-when">2023-05 → 2023-07</div>
+          <div class="t-what">
+            <h3>Data Analysis Intern</h3>
+            <p class="t-where">NatWest Group · Gurgaon, India</p>
+            <ul>
+              <li>Automated anomaly detection and report generation over logs (Python, AWS S3) — cut monitoring time by <strong>90%</strong>.</li>
+              <li>Visualized findings through interactive Tableau dashboards.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="t-when">2022-12 → 2023-01</div>
+          <div class="t-what">
+            <h3>Software Engineering Intern</h3>
+            <p class="t-where">MapmyIndia · Delhi, India</p>
+            <ul>
+              <li>Built a QGIS plugin for geospatial data visualization &amp; manipulation (PyQt, Qt Designer, PostgreSQL).</li>
+              <li>Wrote custom SQL functions and worked hands-on with MapmyIndia APIs.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="t-when">2022-05 → 2022-06</div>
+          <div class="t-what">
+            <h3>Software Mentee</h3>
+            <p class="t-where">Microsoft Engage · Remote</p>
+            <ul>
+              <li>Built a .NET-based data analytics platform for the automotive industry under Microsoft engineer mentorship.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <hr class="divider" />
+
+    <section id="projects" class="reveal">
+      <h2>Projects</h2>
+      <div class="cards">
+
+        <article class="card">
+          <header class="card-h">
+            <h3>FoodGrid</h3>
+            <span class="award">CivicHacks 2026 · Best Overall</span>
+          </header>
+          <p>Full-stack food-system equity platform: integrates government data into an Equity Score that surfaces neighborhood gaps in affordability, transit, and resources. Includes an interactive map, real-time policy simulation, and a multilingual offline AI assistant for residents and policymakers.</p>
+          <ul class="tags">
+            <li>React</li><li>Django</li><li>MongoDB</li><li>MapLibre</li><li>Ollama</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <header class="card-h">
+            <h3>Hybrid Mamba-Attention</h3>
+            <span class="meta">Nov 2025 → Dec 2025</span>
+          </header>
+          <p>Hybrid neural network combining Mamba (state-space models) with Transformer attention plus learned token routing — efficient long-range context retention for scalable sequence understanding.</p>
+          <ul class="tags">
+            <li>PyTorch</li><li>SSMs</li><li>Transformers</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <header class="card-h">
+            <h3>LLM Code Refactor Tool</h3>
+            <span class="meta">May 2024 → Jul 2024</span>
+          </header>
+          <p>AI-powered Python refactoring tool combining Llama 3 (Groq), Tree-sitter, and Retrieval-Augmented Generation to do context-aware, project-wide code updates inside the IDE.</p>
+          <ul class="tags">
+            <li>Llama 3</li><li>Groq</li><li>Tree-sitter</li><li>RAG</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <section id="skills" class="reveal">
+      <h2>Skills</h2>
+      <dl class="skillgroups">
+        <div>
+          <dt>Languages</dt>
+          <dd><ul class="tags"><li>Python</li><li>Java</li><li>C</li><li>SQL</li><li>HTML / CSS</li></ul></dd>
+        </div>
+        <div>
+          <dt>ML / Frameworks</dt>
+          <dd><ul class="tags"><li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li><li>NumPy</li><li>Pandas</li><li>Flask</li></ul></dd>
+        </div>
+        <div>
+          <dt>Tools / Cloud</dt>
+          <dd><ul class="tags"><li>AWS (S3, Lambda, API Gateway, SNS)</li><li>Snowflake</li><li>GitLab CI</li><li>Git</li><li>MongoDB</li><li>PostgreSQL</li><li>Tableau</li></ul></dd>
+        </div>
+      </dl>
+    </section>
+
+    <hr class="divider" />
+
+    <section id="contact" class="reveal">
+      <h2>Contact</h2>
+      <p class="lead">
+        Reach me at <a href="mailto:tarushigandhi19@gmail.com">tarushigandhi19@gmail.com</a>, or find me on <a href="https://www.linkedin.com/in/tarushi-gandhi" target="_blank" rel="noopener">LinkedIn</a> and <a href="https://github.com/t-gandhi-19" target="_blank" rel="noopener">GitHub</a>. <a href="assets/resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p class="mono">// built in boston · 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
